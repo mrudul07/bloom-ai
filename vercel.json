@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "functions": {
+    "server.js": {
+      "maxDuration": 60,
+      "includeFiles": "**/*"
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "server.js"
+    }
+  ]
+}
